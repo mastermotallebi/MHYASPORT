@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <rect width="600" height="600" fill="#F4F4F5"/>
+  <defs>
+    <linearGradient id="shortsBody" x1="150" y1="110" x2="450" y2="490" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6B7068"/>
+      <stop offset="50%" stop-color="#52564F"/>
+      <stop offset="100%" stop-color="#3E413C"/>
+    </linearGradient>
+    <linearGradient id="shortsWaist" x1="165" y1="100" x2="435" y2="185" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#5A5E57"/>
+      <stop offset="100%" stop-color="#3A3D38"/>
+    </linearGradient>
+    <filter id="shShadow" x="0" y="0" width="600" height="600" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#18181B" flood-opacity="0.16"/>
+    </filter>
+  </defs>
+  <g filter="url(#shShadow)">
+    <!-- Sculpted shorts silhouette -->
+    <path d="M174 118 Q300 130 426 118 L458 470 L324 470 L300 315 L276 470 L142 470 Z" fill="url(#shortsBody)"/>
+    <!-- High-waist wide band -->
+    <path d="M174 118 Q300 130 426 118 L430 198 Q300 212 170 198 Z" fill="url(#shortsWaist)"/>
+    <!-- Flatlock seam details -->
+    <path d="M171 196 Q300 210 429 196" stroke="#858A81" stroke-width="2" stroke-opacity="0.65" fill="none"/>
+    <path d="M300 206 L300 316" stroke="#2F322E" stroke-width="2" stroke-opacity="0.55"/>
+    <path d="M196 202 C188 292 184 378 178 468" stroke="#858A81" stroke-width="1.5" stroke-opacity="0.45" fill="none"/>
+    <path d="M404 202 C412 292 416 378 422 468" stroke="#858A81" stroke-width="1.5" stroke-opacity="0.45" fill="none"/>
+    <!-- Hem stitches -->
+    <path d="M144 454 L277 454" stroke="#2F322E" stroke-width="1.5" stroke-opacity="0.5"/>
+    <path d="M323 454 L456 454" stroke="#2F322E" stroke-width="1.5" stroke-opacity="0.5"/>
+    <!-- Clean center seam -->
+    <ellipse cx="300" cy="316" rx="4" ry="8" fill="#2F322E" opacity="0.3"/>
+  </g>
+</svg>

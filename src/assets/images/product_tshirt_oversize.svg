@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <rect width="600" height="600" fill="#F4F4F5"/>
+  <defs>
+    <linearGradient id="teeGrad" x1="120" y1="90" x2="480" y2="510" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ECEBE7"/>
+      <stop offset="55%" stop-color="#DFDDD6"/>
+      <stop offset="100%" stop-color="#CFCCC4"/>
+    </linearGradient>
+    <filter id="teeShadow" x="0" y="0" width="600" height="600" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#18181B" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+  <g filter="url(#teeShadow)">
+    <!-- Back collar depth -->
+    <path d="M240 112 Q300 156 360 112 L344 102 Q300 116 256 102 Z" fill="#C4C1B8"/>
+    <!-- Oversized boxy tee silhouette -->
+    <path d="M240 112 C214 116 170 128 134 152 L80 250 L156 296 L186 246 L180 486 Q300 496 420 486 L414 246 L444 296 L520 250 L466 152 C430 128 386 116 360 112 Q300 162 240 112 Z" fill="url(#teeGrad)"/>
+    <!-- Ribbed crew collar -->
+    <path d="M236 111 Q300 168 364 111 L356 125 Q300 179 244 125 Z" fill="#D5D2CA" stroke="#BDB9B0" stroke-width="1"/>
+    <!-- Drop shoulder seams -->
+    <path d="M186 246 C174 205 162 175 152 146" stroke="#B7B3A9" stroke-width="1.6" stroke-opacity="0.7" fill="none"/>
+    <path d="M414 246 C426 205 438 175 448 146" stroke="#B7B3A9" stroke-width="1.6" stroke-opacity="0.7" fill="none"/>
+    <!-- Subtle fabric folds -->
+    <path d="M214 260 C210 330 218 400 212 468" stroke="#FFFFFF" stroke-width="3" stroke-opacity="0.4" fill="none"/>
+    <path d="M382 280 C388 345 380 412 384 468" stroke="#BDB9B0" stroke-width="2" stroke-opacity="0.35" fill="none"/>
+    <!-- Sleeve & bottom hems -->
+    <path d="M90 242 L162 286" stroke="#BDB9B0" stroke-width="1.5" stroke-opacity="0.7"/>
+    <path d="M510 242 L438 286" stroke="#BDB9B0" stroke-width="1.5" stroke-opacity="0.7"/>
+    <path d="M182 466 Q300 476 418 466" stroke="#BDB9B0" stroke-width="1.6" stroke-opacity="0.75" fill="none"/>
+    <!-- Minimalist printed chest emblem -->
+    <text x="358" y="218" fill="#27272A" font-family="sans-serif" font-size="13" font-weight="600" letter-spacing="2.5">MS</text>
+  </g>
+</svg>

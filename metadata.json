@@ -1,0 +1,8 @@
+{
+  "name": "مهیا اسپرت",
+  "description": "پیش‌نمایش فروشگاه اینترنتی مهیا اسپرت— فروش آنلاین انواع پوشاک ورزشی و اکتیوور زنانه",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

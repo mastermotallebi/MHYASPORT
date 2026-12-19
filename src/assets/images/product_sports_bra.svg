@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <rect width="600" height="600" fill="#F4F4F5"/>
+  <defs>
+    <linearGradient id="braBody" x1="160" y1="120" x2="440" y2="480" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3F3F46"/>
+      <stop offset="55%" stop-color="#27272A"/>
+      <stop offset="100%" stop-color="#18181B"/>
+    </linearGradient>
+    <linearGradient id="braBand" x1="140" y1="360" x2="460" y2="430" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#27272A"/>
+      <stop offset="100%" stop-color="#09090B"/>
+    </linearGradient>
+    <filter id="softShadow" x="0" y="0" width="600" height="600" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#18181B" flood-opacity="0.16"/>
+    </filter>
+  </defs>
+  <g filter="url(#softShadow)">
+    <!-- Back neckline shadow -->
+    <path d="M214 148 Q300 226 386 148 L398 205 L202 205 Z" fill="#111113"/>
+    <!-- Left & Right straps + sculpted cups -->
+    <path d="M196 142 L236 142 C242 202 260 250 300 250 C340 250 358 202 364 142 L404 142 C412 212 436 286 456 364 L144 364 C164 286 188 212 196 142 Z" fill="url(#braBody)"/>
+    <!-- Ribbed wide underband -->
+    <path d="M144 360 L456 360 L460 426 Q300 440 140 426 Z" fill="url(#braBand)"/>
+    <!-- Subtle contour seam lines -->
+    <path d="M238 148 C246 232 232 308 214 358" stroke="#52525B" stroke-width="2" stroke-opacity="0.65" fill="none"/>
+    <path d="M362 148 C354 232 368 308 386 358" stroke="#52525B" stroke-width="2" stroke-opacity="0.65" fill="none"/>
+    <path d="M145 362 Q300 374 455 362" stroke="#71717A" stroke-width="1.5" stroke-opacity="0.55" fill="none"/>
+    <path d="M142 420 Q300 434 458 420" stroke="#3F3F46" stroke-width="1.5" stroke-opacity="0.7" fill="none"/>
+    <!-- Rib texture ticks on band -->
+    <g stroke="#3F3F46" stroke-width="1.2" stroke-opacity="0.45">
+      <line x1="170" y1="368" x2="168" y2="420"/><line x1="192" y1="369" x2="191" y2="422"/>
+      <line x1="214" y1="370" x2="213" y2="424"/><line x1="236" y1="371" x2="236" y2="425"/>
+      <line x1="258" y1="372" x2="258" y2="426"/><line x1="280" y1="372" x2="280" y2="427"/>
+      <line x1="300" y1="372" x2="300" y2="427"/><line x1="320" y1="372" x2="320" y2="427"/>
+      <line x1="342" y1="372" x2="342" y2="426"/><line x1="364" y1="371" x2="364" y2="425"/>
+      <line x1="386" y1="370" x2="387" y2="424"/><line x1="408" y1="369" x2="409" y2="422"/>
+      <line x1="430" y1="368" x2="432" y2="420"/>
+    </g>
+    <!-- Inner subtle brand tab -->
+    <line x1="286" y1="186" x2="314" y2="186" stroke="#71717A" stroke-width="2" stroke-linecap="round"/>
+  </g>
+</svg>
